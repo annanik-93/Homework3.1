@@ -10,7 +10,7 @@ public class Main {
         double variableDouble = 3.14159265358979323846;
         System.out.println();
         System.out.println("Задача 1");
-        System.out.println("Значение переменной variableInt с типом int равно" + variableInt);
+        System.out.println("Значение переменной variableInt с типом int равно " + variableInt);
         System.out.println("Значение переменной variableByte с типом byte равно " + variableByte);
         System.out.println("Значение переменной variableShort с типом short равно " + variableShort);
         System.out.println("Значение переменной variableLong с типом long равно " + variableLong);
